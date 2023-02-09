@@ -6,8 +6,11 @@ References
 * https://github.com/NvChad/NvChad
 * https://github.com/rafi/vim-config
 * https://github.com/optimizacija/neovim-config
+* https://github.com/LazyVim/LazyVim
 
 Plugins
+* https://github.com/folke/lazy.nvim
+* https://github.com/wbthomason/packer.nvim
 * https://github.com/kabouzeid/nvim-lspinstall
 * https://github.com/neovim/nvim-lspconfig
 * https://github.com/glepnir/lspsaga.nvim
