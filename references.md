@@ -7,6 +7,7 @@ References
 * https://github.com/rafi/vim-config
 * https://github.com/optimizacija/neovim-config
 * https://github.com/LazyVim/LazyVim
+* https://github.com/echasnovski/mini.nvim
 
 Plugins
 * https://github.com/folke/lazy.nvim
